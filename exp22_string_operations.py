@@ -1,0 +1,21 @@
+print('Abhishek Pal, Sem V')
+print('Enrollment No. = 0863CS241012')
+
+
+text = 'python programming'
+print(len(text))                   
+print(text.upper())                 
+print(text.lower())                
+print(text.title())                
+print(text[0:6])                   
+print(text[::-1])                    
+print(text + ' language')            
+print(text * 2)                      
+print(text.count('m'))               
+print(text.find('pro'))              
+print(text.replace('python', 'java'))
+words = text.split()                 
+print(words)
+print('-'.join(words))               
+print('  hello  '.strip())           
+print('python' in text)             
